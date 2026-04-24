@@ -174,7 +174,19 @@ This project stabilizes the robot by continuously sensing its tilt angle and app
 
 
 
+\## Contribution
+
+
+
+\### Manjunath K – Testing \& Documentation
+
+
+
+\- Reviewed and improved project documentation
+
+\- Added contribution section for clarity
+
+\- Verified system workflow and explained components
+
 \---
-
-
 
